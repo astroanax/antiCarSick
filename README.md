@@ -9,7 +9,7 @@ Android application to reduce vehicle motion sickness.
 
 ## Screenshot
 
-![./screenshot.png](./screenshot.png)
+![App screenshot](./screenshot.gif)
 
 ## Building
 
